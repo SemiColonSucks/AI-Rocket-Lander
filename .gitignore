@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.mp4
+*.mkv
+*.avi
+.vscode/
+.DS_Store
